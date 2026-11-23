@@ -1,0 +1,1 @@
+Blightcaller (RPG Series Plus) for NeoForge 1.21.1 · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blightcaller-rpg-series-plus) · [Source](https://github.com/Drehverschluss/Blightcaller) · [Report a bug](https://github.com/Drehverschluss/Blightcaller/issues)
