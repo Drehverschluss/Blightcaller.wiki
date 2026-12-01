@@ -18,17 +18,18 @@ The versions are the ones I tested with; they are the lower limits in the mod fi
 
 | Mod | Tested version | What it adds |
 |---|---|---|
-| [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | 0.3.0 | Mana instead of Soul Runes (recommended), see [Spells](Spells#costs) |
+| [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg) | 0.4.1 (0.3.0 for 0.1.0) | Mana instead of Soul Runes (recommended), see [Spells](Spells#costs) |
 | [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) | 2.4.0 | One-handed attacks with the wands (recommended) |
 | [Skill Tree (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/skill-tree) with Pufferfish's Skills | 1.6.1, 0.19.2 | The Blightcaller branch in the Class Skills tab and the weapon nodes, see [Skill tree](Skill-Tree). Skill Tree itself also needs Ranged Weapon API |
 | [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) | 9.5.1 | Rings, amulets and relics, see [Jewelry and relics](Jewelry-and-Relics) |
 | [Jade](https://www.curseforge.com/minecraft/mc-mods/jade) | 15.10.6 | Curse level and every curse with its remaining time in the Jade tooltip |
 | [Health Bars](https://www.curseforge.com/minecraft/mc-mods/health-bars) | 21.1.1 | A row of curses with their seconds at its health bar box (client only) |
-| [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | 21.0.39 | The Dragonbone Blight Wand and Grimoire and their recipes |
+| [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge) | 21.0.39 | The Dragonbone Blight Wand and Grimoire and their recipes |
 | [Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizards) | 3.1.3 | Blightcaller offers at the Wizard Merchant. Blightcaller is no Wizards addon and runs without it |
 | [Stormcaller (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/stormcaller-rpg-series-plus) | 0.4.1 | Both branches in the Class Skills tab and both weapon groups, side by side |
+| [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) and [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders) | 0.8.13, 1.8.14 | Client only. All particles, signs, moments, robe effects and cast particles work with them |
 
-Mods that are not installed are simply skipped: tag entries are optional, the jewelry only exists with Curios, the skill nodes only load with Skill Tree, the Dragonbone weapons only with Better End and the merchant offers only with Wizards.
+Mods that are not installed are simply skipped: tag entries are optional, the jewelry only exists with Curios, the skill nodes only load with Skill Tree, the Dragonbone weapons only with BetterEnd: New Dawn and the merchant offers only with Wizards.
 
 ## Other mods
 
@@ -42,11 +43,11 @@ Mods that are not installed are simply skipped: tag entries are optional, the je
 
 ## Shaders
 
-All effects (curse particles, the slime ball of Blight Burst, the skull of Hex Bolt, the chains of Gravebind, the strands of Drain Soul, the glowing parts of the robes) are made to look right with shader packs. Tested with **Complementary Unbound** and **Euphoria Patches**; other shader packs are not tested. Please report problems with a screenshot on the [issue tracker](https://github.com/Drehverschluss/Blightcaller/issues).
+All effects (the signs of the curses, the moments, the cast particles at the weapon, the slime ball of Blight Burst, the skull of Hex Bolt, the chains of Gravebind, the strands of Drain Soul, the glowing parts of the robes and the brow eye of the Hexbinder Robe) are made to look right with shader packs. Tested on Sodium and Iris with **Complementary Unbound** and **Euphoria Patches**; other shader packs are not tested. With a shader, glowing parts bloom more, and very quiet effects (the Blightspore spores, the faint haze of Grave Mould) are hard to see at night. Please report problems with a screenshot on the [issue tracker](https://github.com/Drehverschluss/Blightcaller/issues).
 
 ## Multiplayer and servers
 
-- Tested on a dedicated server with two players: curses, curse icons, chains and strands are visible to everyone, two Blightcallers on one target tick separately.
+- Tested on a dedicated server with two players: curses, curse icons, signs, chains, strands, cast particles and the robe effects are visible to everyone, two Blightcallers on one target tick separately. The moments and their sounds are drawn and played by every client itself; Last Rites and the Pestilence jump each add one small packet.
 - The server sends its `blightcaller-server.toml` and the spell files to the clients. The JSON configs in `config/blightcaller/` are not sent; keep them equal on server and clients (see [[Configuration]]).
 - Curses keep ticking when the caster logs out (without kill credit) and are saved with the world.
 - Health Bars is client only; the other optional mods belong on server and client.

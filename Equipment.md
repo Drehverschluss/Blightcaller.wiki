@@ -39,6 +39,24 @@
 - The 10 % of the 4-piece bonuses add to the other bonuses of the spell (for Last Rites at curse level 3: +45 % becomes +55 %).
 - The set bonuses are datapack files (`data/blightcaller/equipment_set/blightspore.json` and `hexbinder.json`) that point to the modifier spells `blightspore_pestilence` and `hexbinder_last_rites`.
 
+### Effects of the tier 4 robes
+
+The two tier 4 robes have quiet effects of their own (since 0.2.0). They change no value and only show on the one who wears them.
+
+| Robe | Effect |
+|---|---|
+| Hexbinder Robe (hat) | The brow eye glows brighter while **your own** curses lie on enemies within 24 blocks, more with every cursed enemy: one enemy gives a little more glow, ten almost the full glow. It fades in within about a second and out within two. Curses of other players do not count |
+| Blightspore Robe (top) | Now and then a few matte spores in the pale green of the robe fall from the spore clusters on the shoulders, sink slowly and sway |
+| Blightspore Robe (bottom) | The same from the hem of the robe |
+
+- Each piece shows its own part; no full set is needed. In a fight there are as many spores as outside of it.
+- Never in your own first person view; every other player sees them. No sound.
+- Client options `robes.hexbinder_eye` and `robes.blightspore_spores` (both on by default), see [[Configuration]].
+
+![The brow eye of the Hexbinder Robe glows while the enemies behind carry its curses](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/wiki/hexbinder-eye.jpg)
+
+![Spores at the shoulder of the Blightspore Robe](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/wiki/blightspore-spores.jpg)
+
 ![The two tier 4 sets](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/10-ausruestung-stufe4.png)
 
 ![Blightspore and Hexbinder](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/wiki/robes-tier4.jpg)
@@ -67,12 +85,12 @@ The Blightcaller has no two-handed staff. Its weapons are one-handed **wands** (
 | Blightcaller Wand | 1 | +5 | Hex Bolt | Crafting: Amethyst Shard, Bone |
 | Blight Wand | 2 | +6 | Hex Bolt | Crafting: Soul Torch, Iron Ingot |
 | Netherite Blight Wand | 3 | +7 | Hex Bolt | Smithing: Netherite Upgrade + Blight Wand + Netherite Ingot |
-| Dragonbone Blight Wand | 4 | +8 | Hex Bolt | Crafting, needs Better End |
+| Dragonbone Blight Wand | 4 | +8 | Hex Bolt | Crafting, needs BetterEnd: New Dawn |
 | Gravemother's Fingerbone | 5 (unique) | +10 | Hex Bolt + passive Bone Spike | Loot only |
 | Blightcaller Grimoire | 1 | +5 | Blight Burst | Crafting: Book, Spider Eye, Bone |
 | Blight Grimoire | 2 | +6 | Blight Burst | Crafting: Book, Fermented Spider Eye, Soul Sand or Soul Soil |
 | Netherite Blight Grimoire | 3 | +7 | Blight Burst | Smithing: Netherite Upgrade + Blight Grimoire + Netherite Ingot |
-| Dragonbone Blight Grimoire | 4 | +8 | Blight Burst | Crafting, needs Better End |
+| Dragonbone Blight Grimoire | 4 | +8 | Blight Burst | Crafting, needs BetterEnd: New Dawn |
 | Gravemother's Herbarium | 5 (unique) | +10 | Blight Burst + passive Grave Mould | Loot only |
 
 - All of them: 3 attack damage, 1.6 attack speed, one-handed, in `#rpg_series:weapon_type/damage_wand` (same enchantments as the wands of the RPG Series). With Better Combat the wands stab like the wands of the RPG Series (`bettercombat:wand`); the grimoires have no Better Combat file and hit with the vanilla arm swing.
@@ -82,17 +100,17 @@ The Blightcaller has no two-handed staff. Its weapons are one-handed **wands** (
 
 ![The weapons](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/wiki/weapons.jpg)
 
-### Dragonbone Blight Wand and Grimoire (tier 4, with Better End)
+### Dragonbone Blight Wand and Grimoire (tier 4, with BetterEnd: New Dawn)
 
-Like the tier 4 staves of Wizards, they are made from Better End materials:
+Like the tier 4 staves of Wizards, they are made from BetterEnd: New Dawn materials:
 
 | Weapon | Recipe |
 |---|---|
 | Dragonbone Blight Wand | Fermented Spider Eye top right; Dragon Bone Block in the center with an Aeternium Ingot right of it; Aeternium Ingot bottom left and Dragon Bone Block bottom middle |
 | Dragonbone Blight Grimoire | Fermented Spider Eye on top, Dragon Bone Block – Book – Dragon Bone Block in the middle, two Aeternium Ingots in the bottom corners |
 
-- Without Better End they do not exist (not in the creative tab, not in JEI) and their recipes are skipped. A pack without Better End can register them anyway with `ignore_items_required_mods` in `config/blightcaller/tweaks.json` (server and client the same, restart). They can then come from tier 4 loot.
-- Repair with Aeternium Ingots (with Netherite Ingots without Better End). They do not burn.
+- Without BetterEnd: New Dawn they do not exist (not in the creative tab, not in JEI) and their recipes are skipped. A pack without BetterEnd: New Dawn can register them anyway with `ignore_items_required_mods` in `config/blightcaller/tweaks.json` (server and client the same, restart). They can then come from tier 4 loot.
+- Repair with Aeternium Ingots (with Netherite Ingots without BetterEnd: New Dawn). They do not burn.
 
 ### Gravemother's Fingerbone and Herbarium (unique)
 

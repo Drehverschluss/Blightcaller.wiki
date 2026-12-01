@@ -14,7 +14,7 @@ Blightcaller has no loot tables of its own. Its items are in the **loot tier tag
 | `#rpg_series:loot_tier/tier_2_armors` | Blight Robe (4 pieces) |
 | `#rpg_series:loot_tier/tier_3_weapons` | Netherite Blight Wand, Netherite Blight Grimoire |
 | `#rpg_series:loot_tier/tier_3_armors` | Netherite Blight Robe (4 pieces) |
-| `#rpg_series:loot_tier/tier_4_weapons` | Dragonbone Blight Wand and Grimoire (with Better End) |
+| `#rpg_series:loot_tier/tier_4_weapons` | Dragonbone Blight Wand and Grimoire (with BetterEnd: New Dawn) |
 | `#rpg_series:loot_tier/tier_5_weapons` | Gravemother's Fingerbone, Gravemother's Herbarium |
 | `#rpg_series:loot_tier/tier_5_armors` | Gravemother Upgrade, Gravemother's Spore Crystal, Gravemother's Bone Crystal |
 | `#rpg_series:loot_tier/tier_4_accessories` | Rotheart Signet and Amulet, Witchbone Band and Pendant (Curios) |

@@ -35,7 +35,7 @@ Blightcaller has no config for spell values. Like the RPG Series, every value of
 
 ### Keep in mind
 
-- A datapack replaces the **whole file**. If a later Blightcaller version changes the spell, your copy stays on the old state. After an update, compare your copy with the new file. This matters in the beta, where values can still change.
+- A datapack replaces the **whole file**. If a later Blightcaller version changes the spell, your copy stays on the old state. After an update, compare your copy with the new file.
 - The ids of the eight spells: `hex_bolt`, `blight_burst`, `soul_rot`, `enfeeble`, `gravebind`, `drain_soul`, `pestilence`, `last_rites`. The other files are listed on [[Spells]] and [Skill tree](Skill-Tree).
 
 ## The important fields

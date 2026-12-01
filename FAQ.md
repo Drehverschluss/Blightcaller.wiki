@@ -22,7 +22,7 @@ They only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/c
 On every tier you choose one side: the passive of side A excludes the passive of side B, the spell upgrade of side A the one of side B, and each upgrade lets you choose one of its two modifiers. You can still mix the sides from tier to tier. If the Blightcaller **root** is locked, you are in the separate Blightcaller tab and already have another class (or the other way round); use a respec of Skill Tree, or turn off `class_lock`. See [Skill tree](Skill-Tree).
 
 **Where are the Dragonbone weapons?**
-The Dragonbone Blight Wand and Grimoire need [Better End](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge), like the tier 4 staves of Wizards. Without Better End they do not exist (not in the creative tab, not in JEI). With Better End they are crafted from Dragon Bone Blocks, Aeternium Ingots and a Fermented Spider Eye, or found in tier 4 loot. A pack without Better End can register them anyway with `ignore_items_required_mods` in `config/blightcaller/tweaks.json`. See [[Equipment]].
+The Dragonbone Blight Wand and Grimoire need [BetterEnd: New Dawn](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge), like the tier 4 staves of Wizards. Without BetterEnd: New Dawn they do not exist (not in the creative tab, not in JEI). With BetterEnd: New Dawn they are crafted from Dragon Bone Blocks, Aeternium Ingots and a Fermented Spider Eye, or found in tier 4 loot. A pack without BetterEnd: New Dawn can register them anyway with `ignore_items_required_mods` in `config/blightcaller/tweaks.json`. See [[Equipment]].
 
 **Where are Gravemother's Fingerbone and Herbarium?**
 Only in loot of tier 5 (with the default loot config: end city treasure, Ender Dragon, Wither, Warden). They have no recipe.
@@ -39,5 +39,20 @@ Yes, the book spells, weapons, robes and curses work fully. Only the skill nodes
 **I changed a spell file and nothing happened.**
 Spells are only loaded when the world is joined or the server starts; `/reload` does not reload them. See [Changing spell values](Changing-Spell-Values).
 
-**How do I report a bug or give feedback in the beta?**
+**How do I turn off the effects of the robes?**
+Each player can do it for themself in `blightcaller-client.toml` or in the mod's config screen (Mods → Blightcaller → Config → Tier 4 Robes): `robes.hexbinder_eye = false` keeps the brow eye of the Hexbinder Robe at its normal glow, `robes.blightspore_spores = false` stops the spores of the Blightspore Robe. Neither is ever drawn in your own first person view. See [[Configuration]].
+
+**Why does my friend not hear the sound at curse level 3?**
+The dark chime at curse level 3 is only for players who have one of their own curses on that target, at most once per second. A friend whose curses are not on it sees the ring of hex embers but hears nothing, so a group fight does not ring all the time. The very quiet sound when a cursed enemy dies follows the same rule. See [Visuals and sounds](Visuals-and-Sounds).
+
+**Which curse is on that mob?**
+Every curse has its own sign: sculk souls for Soulburn, drips and rot smoke for Soul Rot, runes around the head for Enfeeble, chains for Gravebind, pale shreds for Soul Rend, spores at the legs for Pestilence. See [Curses](Curses#sign-per-curse).
+
+**There are too many particles in big fights.**
+All Blightcaller particles follow Minecraft's particle setting (Decreased or Minimal), and the signs get thinner on packs anyway. Each player can also turn off the cast particles (`casting.weapon_particles`), the death moment (`moments.death_rot`) and the curse tick flash (`flash`). See [[Configuration]].
+
+**Can I change the sounds or use the particles in my pack?**
+Yes. The particles can be used in spell files and with `/particle`, the sounds can be changed with a resource pack (`sounds.json`, `sound_layers.json`). See [Particles and sounds](Particles-and-Sounds).
+
+**How do I report a bug or give feedback?**
 On the [issue tracker](https://github.com/Drehverschluss/Blightcaller/issues). Please add the Blightcaller version, your mod list or modpack, what you did and what happened, and for crashes or errors the `latest.log` (or the crash report). For balance feedback, tell me which spells, gear and skill tree nodes you used and against what. Screenshots help, especially for problems with shaders.

@@ -19,6 +19,8 @@ Damage is a factor of your Soul Spell Power (0.53 = 53 % of it). Curse damage is
 
 The spell tooltips show these numbers with your own Soul Spell Power and Curse Duration, for example "Soulburn: 1.8 soul damage per second for 4 s (7.2 in total)".
 
+Every spell has its own sounds while it is cast and when it is released, and small particles rise from the tip of your wand or grimoire while you cast. See [Visuals and sounds](Visuals-and-Sounds).
+
 ![Tome of Blight](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/03-zauberbuch.png)
 
 ## Costs
@@ -26,7 +28,7 @@ The spell tooltips show these numbers with your own Soul Spell Power and Curse D
 - **Without RunelessRPG** every spell costs one **Soul Rune** (`runes:soul_stone`), like the Wizards spells cost their runes. See [Getting started](Getting-Started#soul-runes) for the rune recipes.
 - **With [RunelessRPG](https://www.curseforge.com/minecraft/mc-mods/runelessrpg)** they cost mana instead. No rune is needed and none is used; the tooltip shows the mana cost instead of the rune. The costs come from the file `data/blightcaller/runelessrpg/spell_costs/blightcaller.json` (factors on RunelessRPG's tier table, see [Changing spell values](Changing-Spell-Values#mana-costs)).
 
-| Spell | Mana (RunelessRPG defaults, measured) |
+| Spell | Mana (RunelessRPG defaults, measured with RunelessRPG 0.4.1) |
 |---|---|
 | Hex Bolt | 3.5 |
 | Blight Burst | 4 |
@@ -51,7 +53,7 @@ Cast with every Blightcaller wand. A homing bolt (a small curse skull with a sou
 
 Cast with every Blightcaller grimoire. A ball of slime that bursts on impact: every enemy within 3 blocks takes up to 0.54 × Soul Spell Power (full in the center, less towards the edge) and gets **Soulburn** (0.15 per second for 4 s, the same on every target). With the grimoire choice of the Weapon Skills tab (Bursting Blight) the radius is 4.5 blocks and the damage 11 % higher.
 
-![Blight Burst](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/04-faeulnisstoss.png)
+![Blight Burst](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.2.0/04-faeulnisstoss.png)
 
 ## Soul Rot (tier 2)
 
@@ -77,15 +79,15 @@ A channel of 4 s with 8 pulses against one target within 16 blocks: 0.875 × Sou
 
 ## Pestilence (tier 4)
 
-A contagious curse: 0.4 × Soul Spell Power per second for 10 s. After 1 s, and then every 2 s, every carrier infects one enemy within 5 blocks (with a line of sight) that has no Pestilence yet. One cast reaches at most **4 carriers**, the first target included. The copies keep the remaining time and the damage of the cast and all end together with the first one. Places in the chain are not freed when a carrier dies. Monsters are picked first; players, tamed pets and the caster are never infected. Cooldown 8 s.
+A contagious curse: 0.4 × Soul Spell Power per second for 10 s. After 1 s, and then every 2 s, every carrier infects one enemy within 5 blocks (with a line of sight) that has no Pestilence yet. One cast reaches at most **4 carriers**, the first target included. The copies keep the remaining time and the damage of the cast and all end together with the first one. Places in the chain are not freed when a carrier dies. Monsters are picked first; players, tamed pets and the caster are never infected. Every jump sends a swarm of spores from the old carrier to the new one. Cooldown 8 s.
 
-![Pestilence](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/07-seuche.png)
+![Pestilence](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.2.0/07-seuche.png)
 
 ## Last Rites (tier 4)
 
-Speaks the last rites over all enemies within 8 blocks around you. First it deals **4 × Soul Spell Power** to the enemy with the most of your curses (on a tie, the nearest one). Then it **detonates your own curses with damage** on every enemy in range: the damage they would deal in the next 4 s, times 1.5, at once. The detonated curses are gone. Curses of other players and curses without damage (Enfeeble, Gravebind, Soul Rend) stay. Both parts get **+15 % per curse level** of the target. It always counts the full 4 s, also when a curse has less time left, so it pays off to detonate shortly before your curses run out. Instant cast, cooldown 15 s.
+Speaks the last rites over all enemies within 8 blocks around you. First it deals **4 × Soul Spell Power** to the enemy with the most of your curses (on a tie, the nearest one). Then it **detonates your own curses with damage** on every enemy in range: the damage they would deal in the next 4 s, times 1.5, at once. The detonated curses are gone. Curses of other players and curses without damage (Enfeeble, Gravebind, Soul Rend) stay. Both parts get **+15 % per curse level** of the target. It always counts the full 4 s, also when a curse has less time left, so it pays off to detonate shortly before your curses run out. Instant cast, cooldown 15 s. The curses sink into the targets and burst out with their signs, with a deep bell and a ritual circle of hex embers under the main target.
 
-![Last Rites](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/08-letzte-riten.png)
+![Last Rites](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.2.0/08-letzte-riten.png)
 
 ## Other spells
 

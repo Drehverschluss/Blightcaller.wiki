@@ -2,7 +2,7 @@
 
 Curses are the heart of the Blightcaller. They are no vanilla poison or wither: they are own effects that undead and bosses can't shrug off, and every caster keeps their own curses on a target.
 
-![Curse level 3](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/09-fluchstufe.png)
+![Curse level 3](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.2.0/09-fluchstufe.png)
 
 ## The six curses
 
@@ -83,11 +83,29 @@ When an enemy with your curses dies, your curses move on with their **remaining 
 - A moving Pestilence takes no new place in its chain and only spreads on while the chain is not full.
 - Range and the number of moves are in `[soul_migration]` of `blightcaller-server.toml`.
 
+## Sign per curse
+
+Every curse has its own sign on the mob, so you can tell the curses apart without the icons, also when three or four lie on one target.
+
+| Curse | Sign on the mob |
+|---|---|
+| Soulburn | Turquoise sculk souls rise just outside the body |
+| Soul Rot | Green rot drips and rot smoke at the trunk, short rot stains where the drips land |
+| Enfeeble | Violet runes flicker in a circle around the head |
+| Gravebind | Ghostly chains |
+| Soul Rend | Pale shreds of soul tear loose and flutter away to the side |
+| Pestilence | Matte yellow green spores around the legs |
+
+![One sign per curse: Soulburn, Soul Rot, Enfeeble, Gravebind, Soul Rend, Pestilence](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/wiki/signs-per-curse.jpg)
+
+The signs are drawn for every cursed mob within 32 blocks, also on bosses, a little thinner on packs. Deepening Rot makes the sign of your curses with damage denser. The short moments of the class (Last Rites, curse level 3, the spore swarm of Pestilence, the death of a cursed enemy) and the sounds are on [Visuals and sounds](Visuals-and-Sounds).
+
 ## How you see curses
 
 | Where | What |
 |---|---|
-| Particles | Every curse has its own particles on the target (skulls, sculk souls, rot, spores, chains) |
+| Signs | One sign per curse on the target, see [Sign per curse](#sign-per-curse) |
+| Curse level 3 | A ring of hex embers closes above the icons when a target reaches curse level 3, with a dark chime for players with an own curse on it |
 | Curse icons above the head | One icon per curse with its remaining time: a tile that turns grey from the top as the curse runs out, with the seconds in the corner. Your own curses are bright with a violet frame, those of other players pale. By default for the mob you look at and every mob with one of your curses within 16 blocks |
 | Curse veil | A faint violet veil over cursed mobs, stronger with every curse level. Off by default |
 | [Health Bars](https://www.curseforge.com/minecraft/mc-mods/health-bars) | A row of curses with their seconds at the Health Bars box |

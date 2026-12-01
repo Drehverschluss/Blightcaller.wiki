@@ -16,10 +16,12 @@ Blightcaller has two TOML configs and three JSON configs in the `config` folder.
 | Wizard Merchant offers | `blightcaller-server.toml`, `[trades]` | Config | For offers rolled from then on |
 | Where the skill tree branch goes, weapon nodes, class lock | `blightcaller-server.toml`, `[skill_tree]` | Config | `/reload` or restart |
 | Place of the branch and of the weapon nodes | `data/blightcaller/blightcaller_skill_tree/class_branch.json`, `weapon_branch.json` | Datapack, see [Skill tree](Skill-Tree#for-pack-makers) | `/reload` |
-| How you see curses, red flash and hurt sound of curse ticks, Drain Soul look | `blightcaller-client.toml` | Config or the mod's config screen | As soon as it is saved |
+| How you see curses, red flash and hurt sound of curse ticks, Drain Soul look, cast particles, death moment, effects of the tier 4 robes | `blightcaller-client.toml` | Config or the mod's config screen | As soon as it is saved |
+| Particles of a spell (also Blightcaller's own particle types) | `data/blightcaller/spell/<id>.json`, `visuals` | Datapack, see [Particles and sounds](Particles-and-Sounds) | Rejoin / restart |
+| Sounds and their layers | `assets/blightcaller/sounds.json`, `sound_layers.json` | Resource pack, see [Particles and sounds](Particles-and-Sounds) | Reload the resources (F3 + T) |
 | Armor and Soul Spell Power of robes and weapons | `config/blightcaller/equipment.json` | Config | Restart |
 | Rings, amulets, Grave Ember and Blight Surge | `config/blightcaller/trinkets.json` | Config | Restart |
-| Dragonbone weapons without Better End | `config/blightcaller/tweaks.json` | Config | Restart |
+| Dragonbone weapons without BetterEnd: New Dawn | `config/blightcaller/tweaks.json` | Config | Restart |
 | Bosses, immune mobs | Tags `#blightcaller:curse_resistant`, `#blightcaller:curse_immune` | Datapack | `/reload` |
 
 - The **server TOML** is sent to every client when it logs in, so tooltips on the client show the values the server uses. Players who are already online see a changed value in the tooltips after they log in again.
@@ -109,6 +111,12 @@ Only changes what this client shows; spells work the same either way. The option
 | `[curse_display] priority` | `"AUTO"` | `AUTO`, `ICONS`, `JADE` | Only with Jade: `ICONS` keeps the icons and Jade shows only the curse level; `JADE` lets Jade list every curse; `AUTO` = `ICONS` with Health Bars, `JADE` without |
 | `[curse_display] hud_row` | `"AUTO"` | `AUTO`, `NAME`, `TEXT`, `ABOVE`, `BELOW`, `OFF` | Only with Health Bars: where the curse row goes at its box (above the name, below the health, outside above or below, off) |
 | `[drain_soul] torn_soul` | true | | Drain Soul tears a see-through copy of the target out of its body at every pulse |
+| `[casting] weapon_particles` | true | | Small particles at the tip of the wand or grimoire while a Blightcaller spell is cast, yours and those of other players. Off: no cast particles |
+| `[moments] death_rot` | true | | A cursed enemy that dies sheds the signs of its curses besides the usual cloud of death, with a very quiet sound if it wore one of your curses. Off: only the usual cloud, no sound |
+| `[robes] blightspore_spores` | true | | The Blightspore Robe sheds a few matte spores from the shoulders (top) and the hem (bottom), yours in third person and those of other players. Off: no spores |
+| `[robes] hexbinder_eye` | true | | The brow eye of the Hexbinder Robe glows brighter while the wearer's curses lie on enemies within 24 blocks, more with every cursed enemy. Off: the eye always glows as without curses |
+
+The sections `[casting]`, `[moments]` and `[robes]` are new in 0.2.0; an older client config gets them with their defaults on the first start. More about these effects on [Visuals and sounds](Visuals-and-Sounds).
 
 Jade has its own two options for the Blightcaller lines (`Curses (Blightcaller)` and the list or compact style) in its plugin settings.
 
@@ -177,7 +185,7 @@ Chances, durations and cooldowns of the relics are in their spell files (`grave_
 | Field | Default | Meaning |
 |---|---|---|
 | `_comment` | | Explanation, ignored |
-| `ignore_items_required_mods` | false | true: registers the Dragonbone Blight Wand and Grimoire also without Better End (without their recipes; they can come from tier 4 loot). Server and client must use the same value. Restart |
+| `ignore_items_required_mods` | false | true: registers the Dragonbone Blight Wand and Grimoire also without BetterEnd: New Dawn (without their recipes; they can come from tier 4 loot). Server and client must use the same value. Restart |
 | `equipment_defaults_version` | | Set by the mod for `equipment.json` (see below), leave it as it is |
 
 ```json

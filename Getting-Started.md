@@ -78,7 +78,7 @@ Create a **Tome of Blight** at the **Spell Binding Table** of Spell Engine, just
 
 ## Recipe book
 
-Every Blightcaller recipe unlocks in the recipe book as soon as you pick up one of its ingredients. The rune recipes only exist with Runes (always the case, it is required), the Dragonbone recipes only with Better End.
+Every Blightcaller recipe unlocks in the recipe book as soon as you pick up one of its ingredients. The rune recipes only exist with Runes (always the case, it is required), the Dragonbone recipes only with BetterEnd: New Dawn.
 
 ## Next steps
 
