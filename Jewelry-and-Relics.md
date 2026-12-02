@@ -1,6 +1,6 @@
 # Jewelry and relics
 
-![Jewelry and relics](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/12-schmuck-relikte.png)
+![Jewelry and relics](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.2.1/12-schmuck-relikte.png)
 
 - These items **only exist with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios)**. Without it they are not registered, and everything else works as usual.
 - Rings go into the `ring` slot, amulets into `necklace`, relics into the trinket slot of Spell Engine (`spell_trinket`). Blightcaller adds the `ring` and `necklace` slots to players.

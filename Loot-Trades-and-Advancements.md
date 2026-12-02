@@ -1,6 +1,6 @@
 # Loot, trades and advancements
 
-![Loot and trades](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.1.0/14-loot-haendler.png)
+![Loot and trades](https://raw.githubusercontent.com/Drehverschluss/Blightcaller/main/docs/images/0.2.1/14-loot-haendler.png)
 
 ## Loot
 
